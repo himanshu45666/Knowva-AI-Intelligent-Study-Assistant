@@ -141,3 +141,7 @@ B.Tech — Computer Science and Engineering
 ## 📄 License
 
 This project is intended for educational and portfolio purposes. Add a license file if you plan to distribute or reuse the project publicly.
+
+## Project Objective
+
+Knowva AI aims to simplify learning by transforming study materials into interactive and organized educational resources, helping students revise concepts and study more efficiently.
